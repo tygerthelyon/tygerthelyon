@@ -1,21 +1,22 @@
 # Carter Yott
 
-I make tools to improve how I study, such as a quizbowl clue-retrieval program and a few Anki flashcard decks.
+I make tools to improve how I study, including a quizbowl practice and clue-research app and a few Anki flashcard decks.
 
 If you have any questions, you can contact me by [email](mailto:carteryott@icloud.com). I also write a trivia blog on [Substack](https://substack.com/@carteryott).
 
 ## Projects
 
-### [QBCards & StockFisher](https://github.com/tygerthelyon/qbcards)
+### [Arabella & QBCards](https://github.com/tygerthelyon/qbcards) • [Web App](https://buzzdrill.qbdrill.workers.dev) • [Mobile Install](https://tygerthelyon.github.io/arabella/)
 
-This repository holds my Anki collection, built up across the last five years or so. As of November 2026, it contains 11,921 notes and 34,848 cards across fine arts, geography, philosophy, history, and the sciences. It also holds two tools:
+This repository holds **[Arabella](https://github.com/tygerthelyon/qbcards#arabella)**—my quizbowl study app for desktop, web, and mobile—alongside my five-year [Anki collection](https://github.com/tygerthelyon/qbcards#anki-decks) (12,084 notes and 35,191 cards across fine arts, geography, philosophy, history, and the sciences).
 
-- [StockFisher](https://github.com/tygerthelyon/qbcards#stockfisher) mirrors 670,000+ question units from 700+ tournament sets on QBReader into a local SQLite/FTS5 database. It takes an answerline and extracts the recurring clues, orders them by importance—weighing frequency, pyramidality, and difficulty alongside answer exclusivity—and diffs the result against your Anki decks so you can see which clues you're missing.
-- [Buzz Drill](https://github.com/tygerthelyon/qbcards#buzz-drill) is a browser-based tossup reader that pulls clues from your deck, matches them to real instances of that clue in QBReader, and reads it in real-time, tracking your buzz depth and power rate over time.
+- **[Pack Analysis](https://github.com/tygerthelyon/qbcards#pack-analysis)** reads tournament packets word by word (from 700+ QBReader sets or uploaded `.docx`/`.json` packs), tracks conversion, BPA, PP20TUH, and PPB, replays your buzzes against real tournament rooms from [quizbowlstats.com](https://quizbowlstats.com/buzzpoints), and lets you share and combine stats with friends.
+- **[Database & Stock Clues](https://github.com/tygerthelyon/qbcards#database)** replaces my old standalone StockFisher app inside the same browser UI: search 670,000+ question units (offline SQLite/FTS5 mirror or live QBReader) with boolean and regex queries, browse packets, and view recurring stock clues ranked by frequency and answer exclusivity—precomputed across 42,000+ answers for web and phone, and diffed against your Anki decks on desktop.
+- **[Deck Drill](https://github.com/tygerthelyon/qbcards#deck-drill)** pulls real tournament tossups matching studied cards in your Anki collection and tracks your recall over time.
 
-| StockFisher | Anki cards | Buzz Drill |
+| Arabella: Play | Arabella: Database & Stock Clues | Anki cards |
 | :---: | :---: | :---: |
-| [![StockFisher clue research interface](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/stockfisher-app.png?v=20261114)](https://github.com/tygerthelyon/qbcards#stockfisher) | [![Back of the Fur Traders Descending the Missouri card](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/cards-v2/art-back.png?v=fur-traders)](https://github.com/tygerthelyon/qbcards/blob/main/docs/card-gallery.md) | [![Buzz Drill setup and practice interface](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/buzz-drill.png)](https://github.com/tygerthelyon/qbcards#buzz-drill) |
+| [![Arabella tossup player interface](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/arabella-play.png)](https://github.com/tygerthelyon/qbcards#pack-analysis) | [![Arabella Database search and Stock Clues interface](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/arabella-database.png)](https://github.com/tygerthelyon/qbcards#database) | [![Back of the Fur Traders Descending the Missouri card](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/cards-v2/art-back.png?v=fur-traders)](https://github.com/tygerthelyon/qbcards/blob/main/docs/card-gallery.md) |
 
 ---
 
