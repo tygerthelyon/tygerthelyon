@@ -6,17 +6,16 @@ If you have any questions, you can contact me by [email](mailto:carteryott@iclou
 
 ## Projects
 
-### [Arabella & QBCards](https://github.com/tygerthelyon/qbcards) • [Web App](https://buzzdrill.qbdrill.workers.dev) • [Mobile Install](https://tygerthelyon.github.io/arabella/)
+### Arabella & QBCards • [Web App](https://buzzdrill.qbdrill.workers.dev)
 
-This repository holds **[Arabella](https://github.com/tygerthelyon/qbcards#arabella)**—my quizbowl study app for desktop, web, and mobile—alongside my five-year [Anki collection](https://github.com/tygerthelyon/qbcards#anki-decks) (12,084 notes and 35,191 cards across fine arts, geography, philosophy, history, and the sciences).
+**Arabella** is my quizbowl study app for desktop, web, and mobile, built alongside my five-year Anki collection (15,461 notes and 40,892 cards across fine arts, literature, geography, philosophy, history, engineering physics, and the sciences).
 
-- **[Pack Analysis](https://github.com/tygerthelyon/qbcards#pack-analysis)** reads tournament packets word by word (from 700+ QBReader sets or uploaded `.docx`/`.json` packs), tracks conversion, BPA, PP20TUH, and PPB, replays your buzzes against real tournament rooms from [quizbowlstats.com](https://quizbowlstats.com/buzzpoints), and lets you share and combine stats with friends.
-- **[Database & Stock Clues](https://github.com/tygerthelyon/qbcards#database)** replaces my old standalone StockFisher app inside the same browser UI: search 670,000+ question units (offline SQLite/FTS5 mirror or live QBReader) with boolean and regex queries, browse packets, and view recurring stock clues ranked by frequency and answer exclusivity—precomputed across 42,000+ answers for web and phone, and diffed against your Anki decks on desktop.
-- **[Deck Drill](https://github.com/tygerthelyon/qbcards#deck-drill)** pulls real tournament tossups matching studied cards in your Anki collection and tracks your recall over time.
+- **Pack Analysis** reads tournament packets word by word (from 700+ QBReader sets or uploaded `.docx`/`.json` packs) with tossup and bonus timers, tracks conversion, BPA, PP20TUH, and PPB, replays your buzzes against real tournament rooms from [quizbowlstats.com](https://quizbowlstats.com/buzzpoints) (with Est. PPG, gap vs. top 10%, and solo parts), supports targeted miss/guess replay and grouped flashcard review of saved questions, and lets you share and combine stats with friends.
+- **Database & Stock Clues** replaces my old standalone StockFisher app inside the same browser UI: search 670,000+ question units (offline SQLite/FTS5 mirror or live QBReader) with boolean, year/difficulty, and regex queries, browse packets (with Hide Answers and Drill this packet), and view recurring stock clues ranked by frequency, uniqueness, or pyramidality—precomputed across 42,000+ answers for web and phone, and diffed against your Anki decks on desktop.
 
 | Arabella: Play | Arabella: Database & Stock Clues | Anki cards |
 | :---: | :---: | :---: |
-| [![Arabella tossup player interface](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/arabella-play.png)](https://github.com/tygerthelyon/qbcards#pack-analysis) | [![Arabella Database search and Stock Clues interface](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/arabella-database.png)](https://github.com/tygerthelyon/qbcards#database) | [![Back of the Fur Traders Descending the Missouri card](https://raw.githubusercontent.com/tygerthelyon/qbcards/main/docs/images/cards-v2/art-back.png?v=fur-traders)](https://github.com/tygerthelyon/qbcards/blob/main/docs/card-gallery.md) |
+| [![Arabella tossup player interface](assets/arabella-play.png)](https://buzzdrill.qbdrill.workers.dev) | [![Arabella Database search and Stock Clues interface](assets/arabella-database.png)](https://buzzdrill.qbdrill.workers.dev) | ![Back of the Fur Traders Descending the Missouri card](assets/art-back.png) |
 
 ---
 
