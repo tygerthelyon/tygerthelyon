@@ -8,9 +8,7 @@ If you have any questions, you can contact me by [email](mailto:carteryott@iclou
 
 ### [Arabella](https://buzzdrill.qbdrill.workers.dev)
 
-A quizbowl practice app. It reads old tournament packets to you word by word, keeps track of where you buzz, and compares your buzzes with what players at the real tournament did. It also searches the QBReader question database and pulls out the clues that come up most often for an answer.
-
-I use it alongside my Anki decks, which I've been building for about five years.
+An app for practicing quizbowl. It reads tournament packs, keeps track of where you buzz, and compares your buzzes with what players at other tournaments. It keeps track of your stats, and searches the QBReader question database to identify common clues for a given answer; from there, you can quiz yourself based on the clues you missed.
 
 | Play | Database | Anki card |
 | :---: | :---: | :---: |
